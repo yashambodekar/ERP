@@ -1,0 +1,7 @@
+{
+  "SingleQuote" : false,
+  "TabWidth" : 2,
+  "Semi" : true,
+  "TrailingComma" : "es5",
+  "bracketSpacing" : true
+}
